@@ -76,3 +76,7 @@ Founder · Owner · CEO — Alexander Romaskevich
 [Founder profile](https://github.com/oromaskevic23-cmd)
 
 </div>
+
+## Official IMPERIAL Core links
+
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
